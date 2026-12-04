@@ -10,6 +10,7 @@ Consult the table below to determine which version you need to use:
 
 | spring-boot-starter-solace-client-config | Spring Boot | sol-jcsmp |
 |------------------------------------------|-------------|-----------|
+| 3.2.0                                    | 4.2.0       | 10.30.2   |
 | 3.1.5                                    | 4.1.2       | 10.30.2   |
 | 3.1.4                                    | 4.1.2       | 10.30.2   |
 | 3.1.3                                    | 4.1.1       | 10.30.2   |
@@ -34,7 +35,7 @@ Add a dependency in your application POM:
 <dependency>
     <groupId>community.solace.spring.boot</groupId>
     <artifactId>spring-boot-starter-solace-client-config</artifactId>
-    <version>3.1.5</version>
+    <version>3.2.0</version>
 </dependency>
 ```
 
