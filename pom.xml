@@ -50,7 +50,7 @@
     </scm>
 
     <properties>
-        <solace.jcsmp.version>10.30.2</solace.jcsmp.version>
+        <solace.jcsmp.version>10.31.0</solace.jcsmp.version>
         <spring.boot.version>4.2.0</spring.boot.version>
     </properties>
 
